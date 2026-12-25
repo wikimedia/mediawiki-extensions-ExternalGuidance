@@ -1,10 +1,45 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"externalguidance-desc": "عالمی طور تے کھاتہ بݨاوݨا غیر فعال کرو",
+	"externalguidance-machine-translation-heading": "خودکار ترجمہ",
 	"externalguidance-machine-translation-contribute": "حصہ پاؤ",
+	"externalguidance-specialpage-title": "خودکار مواد بہتر بݨاوݨ",
+	"externalguidance-specialpage-mt-intro": "$1 دنیا بھر دے رضاکار لکھدے ہن۔ ایہ مضمون $2 وچ ہک نسخے توں خودکار ترجمہ کیتا ڳیا ہے، تے $3 وچ سدھا ترمیم نئیں کیتا ونڄ سڳدا، پر تساں اڄاں مدد کر سڳدے او۔",
+	"externalguidance-specialpage-mt-intro-pageexist": "$1 دنیا بھر دے رضاکار لکھدے ہن۔ ایہ مضمون $2 وچ ہک نسخے توں خودکار ترجمہ کیتا ڳیا ہے، اتے سدھا ترمیم نئیں کیتا ونڄ سڳدا۔",
+	"externalguidance-specialpage-mt-pageexist": "$1 وچ مدیراں دی دستی شروع کیتی ہک صورت موجود ہے جیندے وچ تساں ودھا کرݨ وچ مدد کر سڳدے ہو۔",
+	"externalguidance-specialpage-intro-machine": "خودکار ترجمہ مفید جائزہ ݙیندا ہے پر ایہ ہمیشہ درست نئیں ہوندا۔",
+	"externalguidance-specialpage-intro-human": "انساناں دا بݨایا مضمون ٻہوں بہتر ہے!",
+	"externalguidance-specialpage-contribute-title": "حصہ پاوݨ دے طریقے",
+	"externalguidance-specialpage-contribute-create": "$1 وچ مضمون بݨاؤ تاں جو ترجمے توں سکھے حقائق شامل تھی سڳن۔",
+	"externalguidance-specialpage-contribute-create-action": "ایں موضوع تے مضمون شروع کرو",
+	"externalguidance-specialpage-contribute-expand": "موجودہ مضمون وچ معلومات گم تھی سڳدی ہے۔ ترجمے توں سکھے حقائق نال مضمون ودھاوݨ تے غور کرو۔",
+	"externalguidance-specialpage-contribute-expand-action": "موجودہ مضمون ودھاؤ",
+	"externalguidance-specialpage-contribute-improve-source": "اصل مضمون بہتر بݨاوݨ ایندے ترجمے پڑھݨ آلے لوکاں دی وی مدد کریسی۔",
+	"externalguidance-specialpage-contribute-improve-source-action": "$1 وچ اصل صورت تدوین کرو",
+	"externalguidance-machine-translation-page-exist": "ایں موضوع تے برادری دا بݨایا مواد [$1 وی دستیاب ہے]",
 	"externalguidance-specialpage-createpage-methods-header": "کیویں شروع کریجے",
-	"externalguidance-specialpage-createpage-title-label": "عنوان"
+	"externalguidance-specialpage-createpage-create-from-scratch": "<strong>ترجمے توں شروع کرو۔</strong> خودکار ترجمہ شروعاتی نقطے دے طور تے ورتیا ویسی۔ ابتدائی ترجمے دا جائزہ گھنݨ اَتے اینکوں بہتر بݨاوݨ کیتے تہاکوں $1 اَتے $2 ݙوہاں تے چنگی مہارت دی لوڑ ہے",
+	"externalguidance-specialpage-createpage-create-from-translation": "<strong>شروع توں شروع کرو۔</strong> مضمون بݨاوݨ کیتے خالی صفحے توں شروع کرو",
+	"externalguidance-machine-translation-page-missing": "$1 وچ گم",
+	"externalguidance-machine-translation-provider-info-title": "$1 توں خودکار ترجمہ",
+	"externalguidance-machine-translation-provider-info": "ایہ $1 مواد $2 نے ترجمہ کر تے تساں کوں ݙتا ہے۔",
+	"externalguidance-machine-translation-provider-terms": "رازداری اتے شرائط جانچو",
+	"externalguidance-machine-translation-access-source-title": "$1 تئیں رسائی",
+	"externalguidance-machine-translation-access-source-page-missing": "اتے “اصل ݙیکھو” اختیار ورتو تاں جو ودھیک پڑھݨ تے ترمیم اوزاراں نال $1 تے اصل مواد تئیں رسائی حاصل کرو۔ تساں کہیں ویلے وی ایں مواد کوں بہتر بݨاوݨ وچ مدد کر سڳدے او۔",
+	"externalguidance-machine-translation-access-source-page-exist": "اتے “اصل ݙیکھو” اختیار ورتو تاں جو ودھیک پڑھݨ تے ترمیم اوزاراں نال $1 تے اصل مواد تئیں رسائی حاصل کرو۔ تساں کہیں ویلے وی ایں مواد کوں بہتر بݨاوݨ وچ مدد کر سڳدے او۔",
+	"externalguidance-machine-translation-contribute-link": "ڄاݨو جو تساں کیویں حصہ پا سڳدے او",
+	"externalguidance-specialpage-createpage-title": "نواں صفحہ بݨاؤ",
+	"externalguidance-specialpage-createpage-title-label": "عنوان",
+	"externalguidance-specialpage-createpage-button-label": "نواں صفحہ بݨاؤ",
+	"externalguidance-specialpage-createpage-button-label-edit": "موجودہ صفحہ ترمیم کرو",
+	"externalguidance-specialpage-createpage-desc": "ایں ناں آلا نواں صفحہ $1 تے بݨایا ویسی",
+	"externalguidance-specialpage-createpage-page-exist": "ایں ناں آلا صفحہ پہلے توں موجود ہے۔",
+	"externalguidance-specialpage-param-missing": "لازمی پیرامیٹر (\"from\", \"to\", \"page\", تے \"language\") وچوں ہک گم ہے۔",
+	"externalguidance-specialpage-invalid-language": "ݙتی ٻولی، $1، درست ٻولی کوڈ نئیں۔",
+	"externalguidance-specialpage-invalid-service": "ݙتی خدمت، $1، درست خدمت ناں نئیں۔"
 }
